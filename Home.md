@@ -1,4 +1,7 @@
 Welcome to the connect-your-tribe-profile-card wiki!
+
+Ik ga deze sprint proberen op een andere manier te documenteren. Dus per week
+
 Criteria
 
 Deze opdracht is done als:
