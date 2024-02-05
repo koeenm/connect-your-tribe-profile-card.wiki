@@ -6,8 +6,12 @@ Als eerste kregen we een presentatie over node.js en hoe je data uit een databas
 
 # Analyse
 
+Om Node.js te beginnen te gebruiken moeten we een beetje begrijpen hoe het werkt. Via de terminal in VS Code typ je eerst `npm install` in. Dit installeert de Node Package Manager. Hierna kan je `npm start` schrijven om een server op te starten. Hiermee open je, in dit geval, het visitekaartje uit het voorbeeld van de college. Als alles werkt zet je de server weer uit door op `ctrl + c` te klikken. Door deze toetsen combinatie stop je alle huidige taken.
+
 # Ontwerpen
 
 # Bouwen
+
+We gaan onze oude profile card uit sprint 1 koppelen.
 
 # Testen
