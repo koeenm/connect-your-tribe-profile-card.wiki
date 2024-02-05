@@ -1,6 +1,6 @@
 Welcome to the connect-your-tribe-profile-card wiki!
 
-Ik ga deze sprint proberen op een andere manier te documenteren. Dus per week
+Ik ga deze sprint proberen op een andere manier te documenteren. Dus per week documenteren om zo misschien een duidelijker overzicht hebben van mijn dev life cycle (hopelijk)
 
 Criteria
 
