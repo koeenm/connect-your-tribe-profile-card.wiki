@@ -12,6 +12,11 @@ Om Node.js te beginnen te gebruiken moeten we een beetje begrijpen hoe het werkt
 
 # Bouwen
 
-We gaan onze oude profile card uit sprint 1 koppelen.
+We gaan onze oude profile card uit sprint 1 koppelen. Ik heb mijn html en css in een ejs bestand gezet. 
+
+#### Aanpak overzetten van jouw visitekaartje naar Node
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/bc9b36cd-dd4d-4221-9d86-fcc877444f10">
+
 
 # Testen
