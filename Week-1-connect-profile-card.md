@@ -95,6 +95,7 @@ backdrop-filter: blur(10px);
 <img height=300 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/5052d44f-8124-492c-9d19-9c55b36b02f6">
 <img height=300 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/9da41db5-bf22-41b0-83c3-d81ec5824206">
 
+Het is bijna niet te zien maar toch een heel leuk detail vind ik
 
 # Integreren
 
