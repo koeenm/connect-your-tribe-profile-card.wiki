@@ -38,6 +38,24 @@ phone_number | ""
 squad_id | 0
 custom | ""
 
+```
+Om gegevens te 'importeren' zodat ze dynamisch zijn, gebruik je een andere soort html code dan wanneer je normaal bijvoorbeeld een plaatje in de html zet:
+
+``` html
+
+        <img src="<%= avatar %>" alt="profielfoto"> 
+
+```
+
+Op deze manier krijg ik, wanneer ik mijn eigen id in de server.js invul, mijn eigen gegevens, in dit geval plaatje.
+
+``` js 
+
+const { data } = await fetchJson('https://fdnd.directus.app/items/person/17')
+
+```
+
+Als ik nu een ander nummer neerzet achter de ` person/ `, dan worden de gegevens van die persoon met dat id getoond.
 
 
 # Testen
