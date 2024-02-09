@@ -55,5 +55,18 @@ const { data } = await fetchJson('https://fdnd.directus.app/items/person/17')
 
 Als ik nu een ander nummer neerzet achter de ` person/ `, dan worden de gegevens van die persoon met dat id getoond.
 
+Kaartje met nieuwe html:
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/6cf62078-5d5b-477b-9a1f-bb084daf0e69">
+
+Als ik nu Ryan's id invul ziet het kaartje er zo uit:
+
+``` js
+const { data } = await fetchJson('https://fdnd.directus.app/items/person/20')
+```
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/fdc2b8c8-d2a9-491b-a294-e61a0e8d232e">
+
+
+
 
 # Testen
