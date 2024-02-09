@@ -71,3 +71,7 @@ const { data } = await fetchJson('https://fdnd.directus.app/items/person/20')
 # Testen
 
 # Integreren
+
+https://vivacious-tan-rhinoceros.cyclic.app/
+
+Ik heb via cyclic mijn website online gezet. Eerst hadden we de site alleen lokaal aan de praat, maar door middel van cyclic kan je je website online zetten.
