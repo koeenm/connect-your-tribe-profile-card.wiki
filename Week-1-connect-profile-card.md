@@ -41,7 +41,7 @@ Om gegevens te 'importeren' zodat ze dynamisch zijn, gebruik je een andere soort
 
 ``` html
 
-        <img src="<%= avatar %>" alt="profielfoto"> 
+<img src="<%= avatar %>" alt="profielfoto"> 
 
 ```
 
@@ -69,6 +69,21 @@ const { data } = await fetchJson('https://fdnd.directus.app/items/person/20')
 
 
 # Testen
+
+Ik heb mijn website door de w3c validator gehaald, en daaruit heb ik geen op- of aanmerkingen gekregen:
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/d0edd568-611b-4be0-a73a-eda8a0f937cf">
+
+Ook heb ik een Lighthouse test gedaan en heb ik daar een score van 100% gekregen:
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/aa36deb5-8ae3-4bf8-a5c7-a70a6484e374">
+
+David, uit het tweede jaar, heeft een 1 op 1 code review voor me gedaan. Hij heeft daarbij gekeken naar hoe de data uit de api word gebruikt in het ejs file, of ik gebruik heb gemaakt van de include structuur met partials en hij heeft gekeken hoe de public folder word gebruikt met static files.
+
+Hij kon niks aan merken en gaf me een compliment dat alles clean was. Hier heeft hij een issue over ingeschoten: 
+
+<img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/770525e9-8918-4c41-9b41-fed932251052">
+
 
 # Integreren
 
