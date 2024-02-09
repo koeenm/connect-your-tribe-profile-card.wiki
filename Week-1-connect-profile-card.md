@@ -23,20 +23,20 @@ We gaan onze oude profile card uit sprint 1 koppelen. Ik heb mijn html en css in
 <html><body>
 <!--StartFragment-->
  
-id | "17"
-name | "Koen"
-prefix | ""
-surname | "Maij"
-role |  0 | "member"
-nickname | ""
-github_handle | "koeenm"
-website | ""
-bio | "oh hey"
-avatar | ""
-email | ""
-phone_number | ""
-squad_id | 0
-custom | ""
+"id" | "17"
+"name" | "Koen"
+"prefix" | ""
+"surname" | "Maij"
+"role" |  0 | "member"
+"nickname" | ""
+"github_handle" | "koeenm"
+"website" | ""
+"bio" | "oh hey"
+"avatar" | ""
+"email" | ""
+"phone_number" | ""
+"squad_id" | 0
+"custom" | ""
 
 ```
 Om gegevens te 'importeren' zodat ze dynamisch zijn, gebruik je een andere soort html code dan wanneer je normaal bijvoorbeeld een plaatje in de html zet:
