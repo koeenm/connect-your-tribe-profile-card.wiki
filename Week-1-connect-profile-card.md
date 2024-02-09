@@ -84,6 +84,17 @@ Hij kon niks aan merken en gaf me een compliment dat alles clean was. Hier heeft
 
 <img width=600 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/770525e9-8918-4c41-9b41-fed932251052">
 
+## Code meenemen van anderen
+
+Bibek had een backdrop filter met blur gebruikt in zijn css, door die backdrop filter word het item waar dit opstaat 'doorzichtig':
+
+``` css
+backdrop-filter: blur(10px);
+```
+
+<img height=300 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/5052d44f-8124-492c-9d19-9c55b36b02f6">
+<img height=300 src="https://github.com/koeenm/connect-your-tribe-profile-card/assets/144009715/9da41db5-bf22-41b0-83c3-d81ec5824206">
+
 
 # Integreren
 
